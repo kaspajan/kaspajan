@@ -12,6 +12,7 @@ X: [@kaspajan](https://x.com/kaspajan)
 | **RobotReady** | Platform that prepares individuals and companies for humanoid robots: content, research and diagnostics of how professions will be affected. | in development |
 | **Municipal newsletters aggregator** | MVP that collects Czech town and village newsletters, processes them and makes them full-text searchable: messy, highly local, non-English public data. | in development |
 | **Necukruj.cz** | Sugar-free food e-shop (Shoptet). Operations, product content, SEO and marketing largely run through Grok Bot agents. | [necukruj.cz](https://www.necukruj.cz) |
+| **Veromat** | Website for a vending machine operator in the Břeclav region: coffee, snack, drink and protein machines, with hospital and clinic references and meeting booking. Built with Grok Bot. | [veromat.cz](https://www.veromat.cz) |
 | **I love Jižní Morava** | Regional portal about South Moravia (WordPress): news, events, trips, housing; research and writing assisted by agents. | [ilovejiznimorava.cz](https://www.ilovejiznimorava.cz) |
 | **I love Valašsko** | Regional portal about Wallachia (WordPress), with news monitoring, editorial and social media agents. | [ilovevalassko.cz](https://www.ilovevalassko.cz) |
 | **eBay Pokémon cards** | Tooling to create, price and manage eBay listings for Pokémon cards. | — |

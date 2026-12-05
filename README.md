@@ -8,12 +8,13 @@ X: [@kaspajan](https://x.com/kaspajan)
 
 | Project | What it is | Link |
 |---|---|---|
-| **Plamínek / Tichá svíčka** | Bilingual (CZ/EN) virtual memorial: light a candle in someone's memory, find places on a map, no registration needed. | [tichasvicka.cz](https://www.tichasvicka.cz) |
+| **Plamínek / Tichá svíčka** | Bilingual (CZ/EN) virtual memorial: light a candle in someone's memory, find places on a map, no registration needed. | [ticha-svicka.vercel.app](https://ticha-svicka.vercel.app) (domain tichasvicka.cz coming) |
 | **RobotReady** | Platform that prepares individuals and companies for humanoid robots: content, research and diagnostics of how professions will be affected. | in development |
 | **Municipal newsletters aggregator** | MVP that collects Czech town and village newsletters, processes them and makes them full-text searchable: messy, highly local, non-English public data. | in development |
 | **Necukruj.cz** | Sugar-free food e-shop (Shoptet). Operations, product content, SEO and marketing largely run through Grok Bot agents. | [necukruj.cz](https://www.necukruj.cz) |
+| **HowManyCubes** | Web app that shows how much sugar is in your food, counted in sugar cubes. A companion to the Necukruj.cz sugar-free mission. | [howmanycubes.vercel.app](https://howmanycubes.vercel.app) |
 | **Veromat** | Website for a vending machine operator in the Břeclav region: coffee, snack, drink and protein machines, with hospital and clinic references and meeting booking. Built with Grok Bot. | [veromat.cz](https://www.veromat.cz) |
-| **I love Jižní Morava** | Regional portal about South Moravia (WordPress): news, events, trips, housing; research and writing assisted by agents. | [ilovejiznimorava.cz](https://www.ilovejiznimorava.cz) |
+| **I love Jižní Morava** | Regional portal about South Moravia (WordPress): news, events, trips, housing; research and writing assisted by agents. Includes an installable home-screen app (PWA) "Průvodce jižní Moravou" with push notifications, and a map and catalog of 1,900+ places in 5 languages. Community since 2013, ~120,000 Facebook followers. | [ilovejiznimorava.cz](https://www.ilovejiznimorava.cz) |
 | **I love Valašsko** | Regional portal about Wallachia (WordPress), with news monitoring, editorial and social media agents. | [ilovevalassko.cz](https://www.ilovevalassko.cz) |
 | **eBay Pokémon cards** | Tooling to create, price and manage eBay listings for Pokémon cards. | — |
 | **Shop & social content** | Daily posts for the Brusinka shop and social channels for my projects. | — |

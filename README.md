@@ -8,7 +8,7 @@ X: [@kaspajan](https://x.com/kaspajan)
 
 | Project | What it is | Link |
 |---|---|---|
-| **Plamínek / Tichá svíčka** | Bilingual (CZ/EN) virtual memorial: light a candle in someone's memory, find places on a map, no registration needed. | [ticha-svicka.vercel.app](https://ticha-svicka.vercel.app) (domain tichasvicka.cz coming) |
+| **Plamínek / Tichá svíčka** | Bilingual (CZ/EN) virtual memorial: light a candle in someone's memory, find places on a map, no registration needed. | [tichasvicka.cz](https://tichasvicka.cz) |
 | **RobotReady** | Platform that prepares individuals and companies for humanoid robots: content, research and diagnostics of how professions will be affected. | in development |
 | **Municipal newsletters aggregator** | MVP that collects Czech town and village newsletters, processes them and makes them full-text searchable: messy, highly local, non-English public data. | in development |
 | **Necukruj.cz** | Sugar-free food e-shop (Shoptet). Operations, product content, SEO and marketing largely run through Grok Bot agents. | [necukruj.cz](https://www.necukruj.cz) |
@@ -34,4 +34,4 @@ Each agent has one job: product uploads, competitor monitoring, supplier communi
 
 ## Next months
 
-Launch Tichá svíčka publicly, deepen RobotReady's research and profession-impact diagnostics, expand the newsletter aggregator's coverage and search quality, finish a reliable eBay listing workflow, and keep growing and tightening the Grok Bot fleet, testing every new Grok capability on it.
+Grow Tichá svíčka now that it is live at tichasvicka.cz, deepen RobotReady's research and profession-impact diagnostics, expand the newsletter aggregator's coverage and search quality, finish a reliable eBay listing workflow, and keep growing and tightening the Grok Bot fleet, testing every new Grok capability on it.
